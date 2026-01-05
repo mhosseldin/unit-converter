@@ -1,6 +1,6 @@
 ## Metric / Imperial Unit Converter
 
-This is a solo project from the Scrimba Frontend Developer path.
+This is a solo project from the Scrimba Fullstack Developer path.
 
 The goal of the project is to build a simple unit conversion app that converts
 between metric and imperial units for:
